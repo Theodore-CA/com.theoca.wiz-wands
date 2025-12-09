@@ -1,0 +1,6 @@
+{
+	"name": "theoca.Runtime.wiz-wands",
+	"references": [
+        "Unity.TextMeshPro"
+    ]
+}

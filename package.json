@@ -1,0 +1,27 @@
+{
+  "name": "com.theoca.wiz-wands",
+  "version": "0.1.0",
+  "displayName": "Wiz-Wands",
+  "description": "3D FPS object modding system.",
+  "unity": "2022.2",
+  "license": "MIT",
+  "dependencies": {
+    "com.unity.probuilder": "5.2.4",
+    "com.unity.textmeshpro": "3.0.7"
+ },
+ "samples": [
+    {
+      "displayName": "DemoScene",
+      "description": "A sample scene demonstrating the Wiz-Wands modding system.",
+      "path": "Samples~/Scenes"
+    }
+  ],
+ "keywords": [
+    "modding"
+  ],
+  "author": {
+    "name": "Theodore Clarke-Abatis",
+    "email": "theoca2023@gmail.com"
+  }
+}
+
